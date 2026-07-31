@@ -211,11 +211,6 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:17150F,50:D4AF37,100:17150F&height=3" width="100%" alt=""/>
 
-<h2>📊 &nbsp; T &nbsp;H &nbsp;E &nbsp; &nbsp;L &nbsp;E &nbsp;D &nbsp;G &nbsp;E &nbsp;R &nbsp; 📊</h2>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AGAMEMNON-HANDLE&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800&bg_color=17150F&title_color=D4AF37&icon_color=8B1A1A&text_color=D6C7A8&ring_color=D4AF37" alt=""/>
-<img width="34%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AGAMEMNON-HANDLE&layout=compact&hide_border=true&langs_count=8&cache_seconds=1800&bg_color=17150F&title_color=D4AF37&text_color=D6C7A8" alt=""/>
-
 <img width="92%" src="https://github-profile-trophy.vercel.app/?username=AGAMEMNON-HANDLE&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt=""/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:17150F,50:D4AF37,100:17150F&height=3" width="100%" alt=""/>
