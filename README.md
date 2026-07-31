@@ -10,11 +10,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17150F,30:4A1D4E,65:8B1A1A,100:D4AF37&height=200&section=header&text=&fontSize=1&animation=fadeIn" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=46&duration=6000&pause=2500&color=D4AF37&center=true&vCenter=true&width=900&height=70&lines=AGAMEMNON" alt="Agamemnon"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=44&duration=6000&pause=2500&color=D4AF37&center=true&vCenter=true&width=900&height=70&lines=PARHAM+MOHAMMADI" alt="Parham Mohammadi"/>
 
-**`ἄναξ ἀνδρῶν`** &nbsp;·&nbsp; *lord of men*
+**`ΑΓΑΜΕΜΝΩΝ`** &nbsp;·&nbsp; **`ἄναξ ἀνδρῶν`** &nbsp;·&nbsp; *lord of men*
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=17&duration=3200&pause=900&color=C9A227&center=true&vCenter=true&width=880&height=40&lines=PARHAM+MOHAMMADI+%C2%B7+XV+WINTERS;BACK-END+DEVELOPER+%C2%B7+AI+ENGINEER;TWICE+CROWNED+UPON+THE+FIELD+OF+AIR;SCHOLAR+OF+HARVARD+%C2%B7+VERITAS;VENI+%C2%B7+VIDI+%C2%B7+VICI" alt="Parham Mohammadi — back-end developer and AI engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=17&duration=3200&pause=900&color=C9A227&center=true&vCenter=true&width=880&height=40&lines=FIFTEEN+WINTERS+%C2%B7+U19+CHAMPION;BACK-END+DEVELOPER+%C2%B7+AI+ENGINEER;TWICE+CROWNED+UPON+THE+FIELD+OF+AIR;SCHOLAR+OF+HARVARD+%C2%B7+VERITAS;VENI+%C2%B7+VIDI+%C2%B7+VICI" alt="Back-end developer and AI engineer, twice crowned upon the field of Air"/>
 
 <br>
 
