@@ -10,7 +10,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17150F,30:4A1D4E,65:8B1A1A,100:D4AF37&height=200&section=header&text=&fontSize=1&animation=fadeIn" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=46&duration=6000&pause=2500&color=D4AF37&center=true&vCenter=true&width=900&height=70&lines=PARHAM MOHAMMADI" alt="Agamemnon"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=46&duration=6000&pause=2500&color=D4AF37&center=true&vCenter=true&width=900&height=70&lines=AGAMEMNON" alt="Agamemnon"/>
 
 **`ἄναξ ἀνδρῶν`** &nbsp;·&nbsp; *lord of men*
 
