@@ -1,195 +1,135 @@
 <!--
 ╔═══════════════════════════════════════════════════════════════════════╗
-║   PARHAM MOHAMMADI · PROFILE README                                   ║
+║   THE CHRONICLE OF PARHAM MOHAMMADI                                    ║
 ║                                                                        ║
 ║   SETUP — one find-and-replace:                                        ║
 ║     PARHAM-USERNAME  →  the real GitHub handle                         ║
-║   OPTIONAL — email / linkedin / portfolio links in the last section.   ║
-║   The contribution snake needs a workflow file; the YAML is included   ║
-║   in a collapsible block just above that section.                      ║
+║   OPTIONAL — the raven / scroll links in the final section.            ║
+║   Blackletter + Roman type is served by Google Fonts through           ║
+║   readme-typing-svg; nothing to install.                               ║
 ╚═══════════════════════════════════════════════════════════════════════╝
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,35:1E40AF,70:0EA5E9,100:22D3EE&height=230&section=header&text=PARHAM%20MOHAMMADI&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=MID-Stack%20Developer%20%20%E2%9C%A6%20%20AI%20Engineer%20%20%E2%9C%A6%20%20Robotics%20World%20Champion&descAlignY=57&descSize=17&animation=fadeIn" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1917,35:7F1D1D,70:A51C30,100:C9A227&height=210&section=header&text=&fontSize=1&animation=fadeIn" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=850&color=22D3EE&center=true&vCenter=true&width=780&height=48&lines=Two-time+FIRA+RoboWorld+Cup+Champion+%F0%9F%A5%87;MID-Stack+Developer+%E2%9C%A6+AI+Engineer+%E2%9C%A6+15+years+old;Harvard+CS50x+%E2%9C%A6+CS50+AI+%E2%9C%A6+CS50+Python;Python+%E2%9C%A6+C+%E2%9C%A6+C%2B%2B+%E2%9C%A6+C%23+%E2%9C%A6+JavaScript+%E2%9C%A6+Arduino;Building+robots+that+think+for+themselves;Next+objective+%E2%9E%9C+RESCUE+MAZE+U19" alt="Two-time FIRA RoboWorld Cup champion, MID-stack developer and AI engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&weight=400&size=52&duration=6000&pause=2500&color=C9A227&center=true&vCenter=true&width=880&height=80&lines=Parham+Mohammadi" alt="Parham Mohammadi"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=17&duration=3400&pause=900&color=A51C30&center=true&vCenter=true&width=860&height=42&lines=SQUIRE+OF+THE+MECHANICAL+ARTS+%C2%B7+FIFTEEN+WINTERS;MID-STACK+DEVELOPER+%C2%B7+ENGINEER+OF+THINKING+ENGINES;TWICE+CROWNED+UPON+THE+FIELD+OF+AIR;SCHOLAR+OF+HARVARD+%C2%B7+CS50x+%C2%B7+CS50+AI+%C2%B7+CS50+PYTHON;THE+NEXT+QUEST+AWAITS+%E2%80%94+THE+LABYRINTH" alt="Squire of the mechanical arts, MID-stack developer, twice crowned upon the field of Air"/>
 
 <br>
 
-<a href="https://github.com/PARHAM-USERNAME"><img src="https://komarev.com/ghpvc/?username=PARHAM-USERNAME&label=PROFILE+VIEWS&color=22D3EE&style=for-the-badge" alt=""/></a>
-<img src="https://img.shields.io/badge/AGE-15-0EA5E9?style=for-the-badge&labelColor=0B1120" alt=""/>
-<img src="https://img.shields.io/badge/🥇_GOLD-2-FFD700?style=for-the-badge&labelColor=0B1120" alt=""/>
-<img src="https://img.shields.io/badge/🥈_SILVER-1-C0C0C0?style=for-the-badge&labelColor=0B1120" alt=""/>
-<img src="https://img.shields.io/badge/🎓_HARVARD-3_CERTS-A51C30?style=for-the-badge&labelColor=0B1120" alt=""/>
-<img src="https://img.shields.io/badge/STATUS-IN_TRAINING-16A34A?style=for-the-badge&labelColor=0B1120" alt=""/>
+<img src="https://img.shields.io/badge/ÆTAS-XV-C9A227?style=for-the-badge&labelColor=1C1917" alt=""/>
+<img src="https://img.shields.io/badge/GOLD-II-D4AF37?style=for-the-badge&labelColor=1C1917" alt=""/>
+<img src="https://img.shields.io/badge/SILVER-I-9CA3AF?style=for-the-badge&labelColor=1C1917" alt=""/>
+<img src="https://img.shields.io/badge/VERITAS-HARVARD_×3-A51C30?style=for-the-badge&labelColor=1C1917" alt=""/>
+<a href="https://github.com/PARHAM-USERNAME"><img src="https://komarev.com/ghpvc/?username=PARHAM-USERNAME&label=PILGRIMS&color=8C6D3F&style=for-the-badge" alt=""/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
+<br><br>
+
+<samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp>
 
 </div>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt=""/> &nbsp;About Me
+## ⚜ &nbsp;`I.` &nbsp;THE BLAZON
 
-<img align="right" width="330" src="https://raw.githubusercontent.com/gist/Ricardo-Alves-Rocha/8f5d3e1a4d0e7b7c07a5b0d4a2c9c5e0/raw/robot.gif" alt=""/>
+<div align="center">
 
-I'm **Parham Mohammadi** — a 15-year-old MID-stack developer and AI engineer who spends most of his life somewhere between a code editor and a soldering iron.
+```
+                         ,^.
+                       <  |  >
+                 ╔═══════════════╗
+                 ║  +   P M   +  ║
+                 ║  ───────────  ║
+                 ║  █ ▄▄▄▄▄▄▄ █  ║
+                 ║  █ █  ▪  █ █  ║
+                 ║  █ █ ███ █ █  ║
+                 ║  █ ▀▀▀▀▀▀▀ █  ║
+                 ╚╗             ╔╝
+                  ╚╗           ╔╝
+                   ╚╗         ╔╝
+                    ╚╗       ╔╝
+                     ╚╗     ╔╝
+                      ╚╗   ╔╝
+                       ╚╗ ╔╝
+                        ╚═╝
 
-I've competed at the **FIRA RoboWorld Cup** on two continents and come home with **two golds and a silver**. I hold **three Harvard CS50 certificates**. And right now I'm building an autonomous robot that has to walk into an unknown maze and find people trapped inside it.
+        F E R R U M   S I N E   M E N T E   P O N D U S   E S T
+```
 
-I build the whole stack: interface, logic, database, and the firmware that makes real hardware move.
+<sub>***Blazon:*** *Sable, a labyrinth Argent between two towers of the same; in chief a craft volant Or.*<br>
+***Motto:*** *"Iron without mind is merely weight."*</sub>
+
+<samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp>
+
+</div>
+
+## ⚜ &nbsp;`II.` &nbsp;THE SQUIRE
+
+```
+   ██████╗   Here begins the chronicle of PARHAM MOHAMMADI,
+   ██╔══██╗  in the fifteenth year of his age — squire of the
+   ██████╔╝  mechanical arts, keeper of engines that think, and
+   ██╔═══╝   twice victor upon the field of Air.
+   ██║
+   ╚═╝
+```
+
+Plainly said: I'm a **MID-stack developer and AI engineer**, fifteen years old, and I live somewhere between a code editor and a soldering iron.
+
+I've competed at the **FIRA RoboWorld Cup** on two continents and returned with **two golds and a silver**. I hold **three Harvard CS50 certificates**. And I'm currently building a robot that must walk into an unknown maze alone and find the people trapped inside it.
+
+I build the entire stack — interface, logic, database, and the firmware that makes real metal move.
 
 ```yaml
-pilot:
-  name:      Parham Mohammadi
-  age:       15
-  roles:     [MID-Stack Developer, AI Engineer, Robotics Competitor]
-  division:  U19
-  medals:    { gold: 2, silver: 1 }
-  theatres:  [🇧🇷 Brazil, 🇨🇦 Canada]
-  education: [Harvard CS50x, Harvard CS50 AI, Harvard CS50 Python]
-  building:  "an autonomous Rescue Maze robot"
-  motto:     "Hardware without software is a paperweight.
-              Software without hardware is a daydream."
+squire:
+  name:       Parham Mohammadi
+  age:        XV                       # fifteen winters
+  station:    [MID-Stack Developer, AI Engineer, Robotics Competitor]
+  lists:      U19
+  laurels:    { gold: II, silver: I }
+  campaigns:  [Brazil · MMXXIV, Canada · MMXXV]
+  learning:   [Harvard CS50x, Harvard CS50 AI, Harvard CS50 Python]
+  forging:    "an autonomous robot for the Labyrinth"
+  creed:      "Ferrum sine mente pondus est.
+               Mens sine ferro somnium."
 ```
-
-<br clear="right"/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 &nbsp;What I Build
+### ⚔ &nbsp;THE CRAFT
 
 - 🤖 **Autonomous robotics** — navigation, sensor fusion, control loops, failsafe logic
-- 🧠 **Applied AI** — search algorithms, machine learning, computer vision, neural networks
-- 🌐 **MID-stack web** — interface, server logic, and database as one system
+- 🧠 **Applied AI** — search, machine learning, computer vision, neural networks
+- 🌐 **MID-stack** — interface, server logic and database as one system
 - ⚡ **Embedded systems** — Arduino firmware, real-time I/O, motor control, PID tuning
-- 🗄️ **Data layer** — schema design, queries, and persistence across four database engines
+- 🗄️ **The data vaults** — schema design and persistence across four engines
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 &nbsp;Right Now
+### 🔥 &nbsp;THE FORGE, PRESENTLY
 
-- 🏁 Training for **Rescue Maze U19** — mapping, victim detection, recovery
-- 🔬 Pushing **AI/ML** further than CS50 AI took me
-- 🛠️ Prototyping cleaner **Arduino** control architectures
-- 📐 Refining flight stabilization from two Air League campaigns
-- 🌍 **Open to collaborations** with robotics teams anywhere
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
-</div>
-
-## 🏆 &nbsp;Hall of Fame
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2600&pause=800&color=FFD700&center=true&vCenter=true&width=640&height=40&lines=3+INTERNATIONAL+PODIUMS;2+CONTINENTS+FLOWN;2+GOLD+%C2%B7+1+SILVER;1+RELENTLESS+TEENAGER" alt="3 international podiums, 2 continents, 2 gold and 1 silver"/>
-
-<br>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/🥇_1st_PLACE-FFD700?style=for-the-badge&labelColor=0B1120" alt=""/>
-
-**FIRA RoboWorld Cup**
-
-`AIR LEAGUE` · `U19`
-
-🇧🇷 **Brazil** · **2024**
-
-<sub>Autonomous aerial robotics — flight stabilization, waypoint navigation and mission execution without a pilot.</sub>
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/🥈_2nd_PLACE-C0C0C0?style=for-the-badge&labelColor=0B1120" alt=""/>
-
-**FIRA RoboWorld Cup**
-
-`SMARTHOME LEAGUE` · `U19`
-
-🇨🇦 **Canada** · **2025**
-
-<sub>Intelligent home automation — sensing, decision logic and coordinated devices responding to a live environment.</sub>
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/🥇_1st_PLACE-FFD700?style=for-the-badge&labelColor=0B1120" alt=""/>
-
-**FIRA Air**
-
-`AIR LEAGUE` · `U19`
-
-🌐 **International** · **2025**
-
-<sub>Second Air League title in two years — a full year of iteration on the 2024 championship platform.</sub>
+- 🏁 Training for the **Labyrinth** — mapping, detection, recovery
+- 🔬 Pressing further into **AI/ML** than CS50 AI could carry me
+- 🛠️ Reforging cleaner **Arduino** control architectures
+- 📐 Refining flight stabilization from two campaigns of Air
+- 🌍 **Open to alliance** with robotics companies anywhere
 
 </td>
 </tr>
 </table>
 
-</div>
+<div align="center"><samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp></div>
 
-```
-    ╔════════════════════════════ TROPHY CABINET ════════════════════════════╗
-    ║                                                                         ║
-    ║   2024  FIRA ROBOWORLD CUP · BRAZIL      AIR · U19                       ║
-    ║         ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   1st   ★ GOLD           ║
-    ║                                                                         ║
-    ║   2025  FIRA ROBOWORLD CUP · CANADA     SMARTHOME · U19                  ║
-    ║         ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱   2nd   ☆ SILVER         ║
-    ║                                                                         ║
-    ║   2025  FIRA AIR · INTERNATIONAL        AIR · U19                        ║
-    ║         ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   1st   ★ GOLD           ║
-    ║                                                                         ║
-    ║   ────────────────────────────────────────────────────────────────────  ║
-    ║   NEXT   RESCUE MAZE · U19                                               ║
-    ║         ▰▰▰▰▰▰▰▰▰▰▰▰▰▰░░░░░░░░░░░░░░░░░░░░░░░░   IN TRAINING  🎯         ║
-    ║                                                                         ║
-    ╚═════════════════════════════════════════════════════════════════════════╝
-```
+## ⚜ &nbsp;`III.` &nbsp;TOURNEYS & TRIUMPHS
 
 <div align="center">
 
-| # | YEAR | EVENT | LEAGUE | DIVISION | LOCATION | RESULT |
-|:-:|:----:|:------|:------:|:--------:|:--------:|:------:|
-| `01` | **2024** | FIRA RoboWorld Cup | Air | `U19` | 🇧🇷 Brazil | 🥇 **1st** |
-| `02` | **2025** | FIRA RoboWorld Cup | SmartHome | `U19` | 🇨🇦 Canada | 🥈 **2nd** |
-| `03` | **2025** | FIRA Air | Air | `U19` | 🌐 International | 🥇 **1st** |
-| `04` | **Next** | Rescue Maze | Rescue | `U19` | ⏳ TBA | 🎯 *inbound* |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
-
-</div>
-
-## 🎓 &nbsp;Harvard University — CS50
-
-<div align="center">
-
-```
-                            ‧ ✦ ‧ ✦ ‧ ✦ ‧
-                     ╭──────────────────────────╮
-                     │      V E R I T A S       │
-                     │   ────────────────────   │
-                     │    HARVARD UNIVERSITY    │
-                     │      C S 5 0  ·  ×3      │
-                     ╰──────────────────────────╯
-                            ‧ ✦ ‧ ✦ ‧ ✦ ‧
-```
-
-<img src="https://img.shields.io/badge/CS50x-Introduction_to_Computer_Science-A51C30?style=for-the-badge&labelColor=0B1120" alt=""/>
-<img src="https://img.shields.io/badge/CS50_AI-Artificial_Intelligence_with_Python-A51C30?style=for-the-badge&labelColor=0B1120" alt=""/>
-<img src="https://img.shields.io/badge/CS50P-Programming_with_Python-A51C30?style=for-the-badge&labelColor=0B1120" alt=""/>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=19&duration=2800&pause=900&color=C9A227&center=true&vCenter=true&width=700&height=40&lines=THREE+PODIUMS+UPON+TWO+CONTINENTS;TWO+CROWNS+OF+GOLD+%C2%B7+ONE+OF+SILVER;ONE+RELENTLESS+SQUIRE" alt="Three podiums upon two continents, two crowns of gold and one of silver"/>
 
 <br>
 
@@ -197,78 +137,193 @@ pilot:
 <tr>
 <td align="center" width="33%" valign="top">
 
-### 🏛️ CS50x
+<img src="https://img.shields.io/badge/★_FIRST_PLACE-D4AF37?style=for-the-badge&labelColor=1C1917" alt=""/>
 
-**Introduction to Computer Science**
+**THE TOURNEY OF BRAZIL**
 
-<sub>The foundation. Low-level thinking, then everything above it.</sub>
+*FIRA RoboWorld Cup*
+
+`LISTS OF AIR` · `U19`
+
+🇧🇷 **Anno Domini MMXXIV**
+
+<sub>Autonomous aerial robotics — stabilization, waypoint navigation and mission execution with no hand upon the reins.</sub>
+
+</td>
+<td align="center" width="33%" valign="top">
+
+<img src="https://img.shields.io/badge/☆_SECOND_PLACE-9CA3AF?style=for-the-badge&labelColor=1C1917" alt=""/>
+
+**THE TOURNEY OF CANADA**
+
+*FIRA RoboWorld Cup*
+
+`LISTS OF SMARTHOME` · `U19`
+
+🇨🇦 **Anno Domini MMXXV**
+
+<sub>Intelligent dwellings — sensing, decision logic and many devices moved in concert as the room itself changes.</sub>
+
+</td>
+<td align="center" width="33%" valign="top">
+
+<img src="https://img.shields.io/badge/★_FIRST_PLACE-D4AF37?style=for-the-badge&labelColor=1C1917" alt=""/>
+
+**THE GRAND TOURNEY OF AIR**
+
+*FIRA Air*
+
+`LISTS OF AIR` · `U19`
+
+🌐 **Anno Domini MMXXV**
+
+<sub>A second crown of Air in as many years — one full year of iteration upon the machine that won the first.</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+```
+   ╔══════════════════════ T H E   R E L I Q U A R Y ══════════════════════╗
+   ║                                                                        ║
+   ║   MMXXIV   FIRA ROBOWORLD CUP · BRAZIL            LISTS OF AIR         ║
+   ║            ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   FIRST    ★ GOLD      ║
+   ║                                                                        ║
+   ║   MMXXV    FIRA ROBOWORLD CUP · CANADA      LISTS OF SMARTHOME         ║
+   ║            ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱   SECOND   ☆ SILVER    ║
+   ║                                                                        ║
+   ║   MMXXV    FIRA AIR · INTERNATIONAL               LISTS OF AIR         ║
+   ║            ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   FIRST    ★ GOLD      ║
+   ║                                                                        ║
+   ║   ──────────────────────────────────────────────────────────────────   ║
+   ║                                                                        ║
+   ║   NEXT     THE LABYRINTH · RESCUE · U19                                ║
+   ║            ▰▰▰▰▰▰▰▰▰▰▰▰▰▰░░░░░░░░░░░░░░░░░░░░░░   THE QUEST STANDS     ║
+   ║                                                                        ║
+   ╚════════════════════════════════════════════════════════════════════════╝
+```
+
+<div align="center">
+
+| # | ANNO | TOURNEY | LISTS | AGE | FIELD | LAUREL |
+|:-:|:----:|:--------|:-----:|:---:|:-----:|:------:|
+| `I` | **MMXXIV** | FIRA RoboWorld Cup | Air | `U19` | 🇧🇷 Brazil | 🥇 **First** |
+| `II` | **MMXXV** | FIRA RoboWorld Cup | SmartHome | `U19` | 🇨🇦 Canada | 🥈 **Second** |
+| `III` | **MMXXV** | FIRA Air | Air | `U19` | 🌐 International | 🥇 **First** |
+| `IV` | **—** | The Labyrinth | Rescue | `U19` | ⏳ Yet to come | 🎯 *the quest* |
+
+<samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp>
+
+</div>
+
+## ⚜ &nbsp;`IV.` &nbsp;THE SCHOLAR'S SCROLLS
+
+<div align="center">
+
+```
+                    ·  ·  ·   ✧   ·  ·  ·
+        ╔═══════════════════════════════════════════╗
+        ║   ·   ,-------------------------------,   ║
+        ║   ·   |         V E R I T A S         |   ║
+        ║   ·   |   ─────────────────────────   |   ║
+        ║   ·   |     H A R V A R D   V N I V   |   ║
+        ║   ·   |   ─────────────────────────   |   ║
+        ║   ·   |     C S 5 0   ·   T H R I C E |   ║
+        ║   ·   '-------------------------------'   ║
+        ╚═══════════════════════════════════════════╝
+                    ·  ·  ·   ✧   ·  ·  ·
+```
+
+<img src="https://img.shields.io/badge/CS50x-INTRODUCTION_TO_COMPUTER_SCIENCE-A51C30?style=for-the-badge&labelColor=1C1917" alt=""/>
+<img src="https://img.shields.io/badge/CS50_AI-ARTIFICIAL_INTELLIGENCE_WITH_PYTHON-A51C30?style=for-the-badge&labelColor=1C1917" alt=""/>
+<img src="https://img.shields.io/badge/CS50P-PROGRAMMING_WITH_PYTHON-A51C30?style=for-the-badge&labelColor=1C1917" alt=""/>
+
+<br>
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+
+### 🏛️ &nbsp;THE FIRST SCROLL
+
+**CS50x**
+
+*Introduction to Computer Science*
+
+<sub>The foundation stone. The low mysteries first, then all that is built upon them.</sub>
 
 `C` `Arrays` `Algorithms`
 `Memory` `Pointers`
 `Data Structures` `Python`
 `SQL` `HTML/CSS/JS` `Flask`
 
-<sub>**Why it matters:** taught me what memory actually costs — the reason my embedded code runs on a microcontroller with kilobytes to spare.</sub>
+<sub>**Why it serves me:** it taught me what memory truly costs — the reason my firmware runs on a chip with kilobytes to spare.</sub>
 
 </td>
 <td align="center" width="33%" valign="top">
 
-### 🧠 CS50 AI
+### 🧠 &nbsp;THE SECOND SCROLL
 
-**Artificial Intelligence with Python**
+**CS50 AI**
 
-<sub>How machines search, reason, and learn.</sub>
+*Artificial Intelligence with Python*
+
+<sub>How an engine may search, reason, doubt, and learn.</sub>
 
 `Search` `Adversarial Search`
 `Knowledge` `Uncertainty`
 `Optimization` `Learning`
 `Neural Networks` `Language`
 
-<sub>**Why it matters:** pathfinding and uncertainty are exactly the problem a rescue robot faces in an unmapped maze.</sub>
+<sub>**Why it serves me:** pathfinding under uncertainty is precisely the trial a rescue robot faces in an unmapped maze.</sub>
 
 </td>
 <td align="center" width="33%" valign="top">
 
-### 🐍 CS50P
+### 🐍 &nbsp;THE THIRD SCROLL
 
-**Programming with Python**
+**CS50P**
 
-<sub>Writing Python that other people can trust.</sub>
+*Programming with Python*
+
+<sub>To write Python that other hands may trust.</sub>
 
 `Functions` `Conditionals`
 `Loops` `Exceptions`
 `Libraries` `Unit Tests`
 `File I/O` `Regex` `OOP`
 
-<sub>**Why it matters:** unit testing changed how I build — flight code you can't test is flight code you can't trust.</sub>
+<sub>**Why it serves me:** testing changed how I build — flight code you cannot test is flight code you cannot trust.</sub>
 
 </td>
 </tr>
 </table>
 
-```
-   CS50x    C · memory · algorithms · data structures · web        [ ✓ COMPLETE ]
-   CS50 AI  search · knowledge · uncertainty · ML · neural nets    [ ✓ COMPLETE ]
-   CS50P    OOP · testing · regex · file I/O · libraries           [ ✓ COMPLETE ]
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
-
 </div>
 
-## 🛠️ &nbsp;Arsenal
+```
+   CS50x     C · memory · algorithms · data structures · web      [ SEALED ✓ ]
+   CS50 AI   search · knowledge · uncertainty · ML · neural nets  [ SEALED ✓ ]
+   CS50P     OOP · testing · regex · file I/O · libraries         [ SEALED ✓ ]
+```
+
+<div align="center"><samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp></div>
+
+## ⚜ &nbsp;`V.` &nbsp;THE ARMOURY
 
 <div align="center">
 
-### Languages
+### ⚔ &nbsp;Blades — *the languages*
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,arduino,html,css&theme=dark" alt="Python, C, C++, C#, JavaScript, Arduino, HTML, CSS"/>
 
-### Databases
+### 🗝️ &nbsp;Vaults — *the databases*
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,mysql&theme=dark" alt="PostgreSQL, MongoDB, SQLite, MySQL"/>
 
-### Frameworks & Tools
+### 🛡️ &nbsp;Armour — *frameworks & tools*
 
 <img src="https://skillicons.dev/icons?i=flask,tensorflow,opencv,git,github,vscode,linux,raspberrypi&theme=dark" alt="Flask, TensorFlow, OpenCV, Git, GitHub, VS Code, Linux, Raspberry Pi"/>
 
@@ -292,41 +347,41 @@ pilot:
 </div>
 
 ```
-   LANGUAGES     python      ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   primary
-                 arduino     ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   primary
-                 c / c++     ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱   advanced
-                 c#          ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱   proficient
-                 javascript  ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱   proficient
-                 jinja       ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱   proficient
+   BLADES        python      ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   sword hand
+                 arduino     ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   sword hand
+                 c / c++     ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱   well drilled
+                 c#          ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱   practised
+                 javascript  ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱   practised
+                 jinja       ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱   practised
 
-   DATABASES     postgresql  ·  mongodb  ·  sqlite  ·  mysql
+   VAULTS        postgresql  ·  mongodb  ·  sqlite  ·  mysql
    DOMAINS       robotics  ·  ai/ml  ·  embedded  ·  web  ·  data
 ```
 
 <details>
-<summary><b>⚙️ &nbsp;Embedded &amp; Robotics Toolkit — click to expand</b></summary>
+<summary><b>🔒 &nbsp;OPEN THE INNER ARMOURY — embedded &amp; robotics craft</b></summary>
 
 <br>
 
-| Subsystem | Capability |
+| Craft | Mastery |
 |:--|:--|
-| **Microcontrollers** | Arduino UNO / Nano / Mega, ESP-class boards, custom pin mapping |
-| **Sensing** | IMU, ultrasonic, time-of-flight, IR arrays, encoders, sensor fusion |
-| **Actuation** | DC motors, servos, ESCs, motor drivers, PID tuning, calibration routines |
-| **Communication** | I²C · SPI · UART · serial protocols · telemetry links |
-| **Flight Systems** | Stabilization loops, autonomous waypoints, altitude hold, failsafe logic |
-| **SmartHome** | Environmental sensing, event-driven automation, multi-device coordination |
-| **Rescue Logic** | Wall-following, maze mapping, dead-reckoning, victim detection, recovery |
-| **Practice** | Version control, unit testing, iterative field testing, log-driven debugging |
+| **Engines** | Arduino UNO / Nano / Mega, ESP-class boards, custom pin mapping |
+| **Senses** | IMU, ultrasonic, time-of-flight, IR arrays, encoders, sensor fusion |
+| **Sinews** | DC motors, servos, ESCs, motor drivers, PID tuning, calibration |
+| **Tongues** | I²C · SPI · UART · serial protocols · telemetry links |
+| **Flight** | Stabilization loops, autonomous waypoints, altitude hold, failsafes |
+| **Dwellings** | Environmental sensing, event-driven automation, device concert |
+| **Rescue** | Wall-following, maze mapping, dead-reckoning, detection, recovery |
+| **Discipline** | Version control, unit testing, field trials, log-driven debugging |
 
 </details>
 
 <details>
-<summary><b>🐍 &nbsp;Contribution Snake — setup workflow (click to expand)</b></summary>
+<summary><b>🐍 &nbsp;THE SERPENT OF THE LEDGER — summoning rite (setup)</b></summary>
 
 <br>
 
-Create `.github/workflows/snake.yml` in the profile repository:
+Inscribe `.github/workflows/snake.yml` within the profile repository:
 
 ```yaml
 name: Generate Snake
@@ -354,28 +409,26 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-Run it once from the **Actions** tab, and the snake below comes alive.
+Run it once from the **Actions** tab, and the serpent wakes.
 
 </details>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
-</div>
+<div align="center"><samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp></div>
 
-## 📊 &nbsp;GitHub Analytics
+## ⚜ &nbsp;`VI.` &nbsp;THE SCRIBE'S LEDGER
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=PARHAM-USERNAME&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight&bg_color=0B1120&title_color=22D3EE&icon_color=0EA5E9&text_color=94A3B8" alt=""/>
-<img width="48%" src="https://streak-stats.demolab.com?user=PARHAM-USERNAME&hide_border=true&theme=tokyonight&background=0B1120&ring=22D3EE&fire=6D28D9&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" alt=""/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=PARHAM-USERNAME&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=1C1917&title_color=C9A227&icon_color=A51C30&text_color=D6C7A8&ring_color=C9A227" alt=""/>
+<img width="48%" src="https://streak-stats.demolab.com?user=PARHAM-USERNAME&hide_border=true&background=1C1917&ring=C9A227&fire=A51C30&currStreakLabel=C9A227&sideLabels=D6C7A8&dates=8C6D3F&stroke=8C6D3F&sideNums=D6C7A8&currStreakNum=C9A227" alt=""/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARHAM-USERNAME&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0B1120&title_color=22D3EE&text_color=94A3B8" alt=""/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARHAM-USERNAME&layout=compact&hide_border=true&langs_count=8&bg_color=1C1917&title_color=C9A227&text_color=D6C7A8" alt=""/>
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=PARHAM-USERNAME&hide_border=true&bg_color=0B1120&color=22D3EE&line=6D28D9&point=FFFFFF&area=true&area_color=0EA5E9&title_color=22D3EE" alt=""/>
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=PARHAM-USERNAME&hide_border=true&bg_color=1C1917&color=C9A227&line=A51C30&point=D6C7A8&area=true&area_color=7F1D1D&title_color=C9A227" alt=""/>
 
-<img width="92%" src="https://github-profile-trophy.vercel.app/?username=PARHAM-USERNAME&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt=""/>
+<img width="92%" src="https://github-profile-trophy.vercel.app/?username=PARHAM-USERNAME&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt=""/>
 
-### 🐍 Contribution Snake
+### 🐍 &nbsp;The Serpent of the Ledger
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PARHAM-USERNAME/PARHAM-USERNAME/output/github-snake-dark.svg"/>
@@ -383,24 +436,24 @@ Run it once from the **Actions** tab, and the snake below comes alive.
   <img width="95%" src="https://raw.githubusercontent.com/PARHAM-USERNAME/PARHAM-USERNAME/output/github-snake.svg" alt=""/>
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
+<samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp>
 
 </div>
 
-## 🎯 &nbsp;Next Objective — Rescue Maze U19
+## ⚜ &nbsp;`VII.` &nbsp;THE LABYRINTH — *the quest that stands*
 
 > [!IMPORTANT]
-> **The task:** enter an unknown maze. Map it. Find the victims. Get out. No pilot, no map, no second attempt.
+> **The trial:** enter a maze no one has mapped. Chart it. Find the souls within. Return. No pilot, no map, no second attempt.
 
 ```
-        █████████████████████      ▶  entry point
-        █▶··█···········█···█      ·  traced route
-        ███·█·█████████·█·█·█      ⚑  victim located
-        █···█·········█·█·█·█      █  wall
+        █████████████████████       >  the entering
+        █>··█···········█···█       ·  the thread
+        ███·█·█████████·█·█·█       ¶  a soul found
+        █···█·········█·█·█·█       █  the wall
         █·███████████·█·█·█·█
-        █·············█···█·█         RUN 01 ·········· mapped
-        █·█████████████████·█         RUN 02 ·········· optimized
-        █·················⚑·█         RUN 03 ·········· inbound
+        █·············█···█·█          RUN I ····· charted
+        █·█████████████████·█          RUN II ···· quickened
+        █·················¶·█          RUN III ··· yet to come
         █████████████████████
 ```
 
@@ -408,70 +461,66 @@ Run it once from the **Actions** tab, and the snake below comes alive.
 <tr>
 <td width="50%" valign="top">
 
-**Engineering challenges**
+**⚔ &nbsp;THE TRIALS**
 
-- Mapping an environment with no prior knowledge
-- Dead-reckoning drift correction over long runs
-- Victim detection under unpredictable conditions
-- Recovering from stalls, slips, and ramps
-- Doing all of it inside a strict time limit
+- Charting a world with no prior knowledge of it
+- Correcting dead-reckoning drift across a long run
+- Finding the fallen under unpredictable conditions
+- Recovering from stalls, slips and ramps
+- All of it within a strict and unforgiving hour
 
 </td>
 <td width="50%" valign="top">
 
-**What carries over**
+**🛡️ &nbsp;WHAT I CARRY IN**
 
-- Sensor fusion from two Air League campaigns
-- Control loops and PID tuning from flight work
-- Search & uncertainty from CS50 AI
+- Sensor fusion from two campaigns of Air
+- Control loops and PID tuning from flight
+- Search and uncertainty from CS50 AI
 - Memory-frugal C from CS50x
-- Testing discipline from CS50P
+- The testing discipline of CS50P
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
-</div>
+<div align="center"><samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp></div>
 
-## 🗺️ &nbsp;The Journey So Far
+## ⚜ &nbsp;`VIII.` &nbsp;THE CHRONICLE
 
 ```mermaid
 flowchart LR
-    A(["🥇 2024<br/>FIRA BRAZIL<br/>Air · U19"]) --> B(["🥈 2025<br/>FIRA CANADA<br/>SmartHome · U19"])
-    B --> C(["🥇 2025<br/>FIRA AIR<br/>Air · U19"])
-    C --> D(["🎓 HARVARD<br/>CS50x · CS50 AI<br/>CS50 Python"])
-    D --> E(["🎯 NEXT<br/>RESCUE MAZE<br/>U19"])
+    A(["★ MMXXIV<br/>BRAZIL<br/>Lists of Air"]) --> B(["☆ MMXXV<br/>CANADA<br/>Lists of SmartHome"])
+    B --> C(["★ MMXXV<br/>FIRA AIR<br/>Lists of Air"])
+    C --> D(["✦ HARVARD<br/>Veritas<br/>CS50x · AI · P"])
+    D --> E(["⚔ THE QUEST<br/>THE LABYRINTH<br/>Rescue · U19"])
 
-    style A fill:#FFD700,stroke:#0B1120,stroke-width:3px,color:#0B1120
-    style B fill:#C0C0C0,stroke:#0B1120,stroke-width:3px,color:#0B1120
-    style C fill:#FFD700,stroke:#0B1120,stroke-width:3px,color:#0B1120
-    style D fill:#A51C30,stroke:#0B1120,stroke-width:3px,color:#FFFFFF
-    style E fill:#22D3EE,stroke:#0B1120,stroke-width:3px,color:#0B1120
+    style A fill:#C9A227,stroke:#1C1917,stroke-width:3px,color:#1C1917
+    style B fill:#9CA3AF,stroke:#1C1917,stroke-width:3px,color:#1C1917
+    style C fill:#C9A227,stroke:#1C1917,stroke-width:3px,color:#1C1917
+    style D fill:#A51C30,stroke:#1C1917,stroke-width:3px,color:#F5E9D0
+    style E fill:#1C1917,stroke:#C9A227,stroke-width:3px,color:#C9A227
 ```
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:0EA5E9,100:6D28D9&height=4" width="100%" alt=""/>
-</div>
+<div align="center"><samp>❖ ────────────────────────────── ⚜ ────────────────────────────── ❖</samp></div>
 
-## 📫 &nbsp;Connect
+## ⚜ &nbsp;`IX.` &nbsp;SEND WORD
 
 <div align="center">
 
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/PARHAM-USERNAME"><img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/></a>
-<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/BY_RAVEN-A51C30?style=for-the-badge&logo=gmail&logoColor=F5E9D0&labelColor=1C1917" alt="Email"/></a>
+<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/THE_GUILD_HALL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=F5E9D0&labelColor=1C1917" alt="LinkedIn"/></a>
+<a href="https://github.com/PARHAM-USERNAME"><img src="https://img.shields.io/badge/THE_WORKSHOP-1C1917?style=for-the-badge&logo=github&logoColor=C9A227&labelColor=1C1917" alt="GitHub"/></a>
+<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/THE_GALLERY-C9A227?style=for-the-badge&logo=vercel&logoColor=1C1917&labelColor=1C1917" alt="Portfolio"/></a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=4200&pause=1000&color=94A3B8&center=true&vCenter=true&width=800&height=45&lines=%22I+don't+just+write+code+%E2%80%94+I+teach+machines;to+find+their+own+way+out+of+the+maze.%22" alt="I don't just write code — I teach machines to find their own way out of the maze"/>
+<img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English&weight=400&size=21&duration=4600&pause=1200&color=C9A227&center=true&vCenter=true&width=860&height=48&lines=%22I+do+not+merely+write+code+%E2%80%94+I+teach+engines;to+find+their+own+way+out+of+the+maze.%22" alt="I do not merely write code — I teach engines to find their own way out of the maze"/>
 
 <br>
 
-⭐ **If something here sparks an idea, drop a star. It fuels the next build.**
+<samp>★ &nbsp;**Should aught herein strike the flint, leave a star. It is fuel for the next forging.** &nbsp;★</samp>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,30:0EA5E9,65:1E40AF,100:0B1120&height=160&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A227,30:A51C30,65:7F1D1D,100:1C1917&height=170&section=footer" width="100%" alt=""/>
 
 </div>
