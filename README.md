@@ -209,7 +209,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17150F,50:D4AF37,100:17150F&height=3" width="100%" alt=""/>
+
 
 <img width="92%" src="https://github-profile-trophy.vercel.app/?username=AGAMEMNON-HANDLE&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt=""/>
 
