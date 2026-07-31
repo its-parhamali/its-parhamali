@@ -14,7 +14,7 @@
 
 **`ΑΓΑΜΕΜΝΩΝ`** &nbsp;·&nbsp; **`ἄναξ ἀνδρῶν`** &nbsp;·&nbsp; *lord of men*
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=17&duration=3200&pause=900&color=C9A227&center=true&vCenter=true&width=880&height=40&lines=FIFTEEN+WINTERS+%C2%B7+U19+CHAMPION;BACK-END+DEVELOPER+%C2%B7+AI+ENGINEER;TWICE+CROWNED+UPON+THE+FIELD+OF+AIR;SCHOLAR+OF+HARVARD+%C2%B7+VERITAS;VENI+%C2%B7+VIDI+%C2%B7+VICI" alt="Back-end developer and AI engineer, twice crowned upon the field of Air"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=17&duration=3200&pause=900&color=C9A227&center=true&vCenter=true&width=880&height=40&lines=FIFTEEN+WINTERS+%C2%B7+U19+CHAMPION;MID-STACK+DEVELOPER+%C2%B7+AI+ENGINEER;TWICE+CROWNED+UPON+THE+FIELD+OF+AIR;SCHOLAR+OF+HARVARD+%C2%B7+VERITAS;VENI+%C2%B7+VIDI+%C2%B7+VICI" alt="MID-stack developer and AI engineer, twice crowned upon the field of Air"/>
 
 <br>
 
@@ -31,7 +31,7 @@
 ```
    ╔══════════════════════════════════════════════════════════════════╗
    ║                                                                  ║
-   ║        BACK-END DEVELOPER   ·   AI ENGINEER   ·   U19 CHAMPION    ║
+   ║        MID-STACK DEVELOPER  ·   AI ENGINEER   ·   U19 CHAMPION    ║
    ║                                                                  ║
    ║        LANGVAGES  ·  Python   |  C / C++  |  C#  |  JavaScript    ║
    ║        FRAMEWORKS  ·  Django  |  FastAPI  |  Flask  |  Jinja      ║
@@ -46,7 +46,7 @@
    ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-<sub>Fifteen years old. I build the whole back end — logic, data, and the firmware that makes real metal move — and I have carried it onto competition floors on two continents.</sub>
+<sub>Fifteen years old. I build the full middle of the stack — server logic, data, and the firmware that makes real metal move — and I have carried it onto competition floors on two continents.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:17150F,50:D4AF37,100:17150F&height=3" width="100%" alt=""/>
 
@@ -165,7 +165,7 @@
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,html,css&theme=dark" alt="Python, C, C++, C#, JavaScript, HTML, CSS"/>
 
-**🏛 &nbsp;BACK-END FRAMEWORKS**
+**🏛 &nbsp;FRAMEWORKS & SERVERS**
 
 <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nginx&theme=dark" alt="Django, FastAPI, Flask, Nginx"/>
 
@@ -213,12 +213,8 @@ flowchart LR
 
 <h2>📊 &nbsp; T &nbsp;H &nbsp;E &nbsp; &nbsp;L &nbsp;E &nbsp;D &nbsp;G &nbsp;E &nbsp;R &nbsp; 📊</h2>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=AGAMEMNON-HANDLE&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=17150F&title_color=D4AF37&icon_color=8B1A1A&text_color=D6C7A8&ring_color=D4AF37" alt=""/>
-<img width="48%" src="https://streak-stats.demolab.com?user=AGAMEMNON-HANDLE&hide_border=true&background=17150F&ring=D4AF37&fire=8B1A1A&currStreakLabel=D4AF37&sideLabels=D6C7A8&dates=8C6D3F&stroke=8C6D3F&sideNums=D6C7A8&currStreakNum=D4AF37" alt=""/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AGAMEMNON-HANDLE&layout=compact&hide_border=true&langs_count=8&bg_color=17150F&title_color=D4AF37&text_color=D6C7A8" alt=""/>
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=AGAMEMNON-HANDLE&hide_border=true&bg_color=17150F&color=D4AF37&line=8B1A1A&point=D6C7A8&area=true&area_color=4A1D4E&title_color=D4AF37" alt=""/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AGAMEMNON-HANDLE&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800&bg_color=17150F&title_color=D4AF37&icon_color=8B1A1A&text_color=D6C7A8&ring_color=D4AF37" alt=""/>
+<img width="34%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AGAMEMNON-HANDLE&layout=compact&hide_border=true&langs_count=8&cache_seconds=1800&bg_color=17150F&title_color=D4AF37&text_color=D6C7A8" alt=""/>
 
 <img width="92%" src="https://github-profile-trophy.vercel.app/?username=AGAMEMNON-HANDLE&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt=""/>
 
