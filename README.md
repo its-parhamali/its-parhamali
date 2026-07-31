@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:2563EB,100:06B6D4&height=220&section=header&text=Parham%20Mohammadi&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=MIS-Stack%20Developer%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Robotics%20World%20Champion&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:2563EB,100:06B6D4&height=220&section=header&text=Parham%20Mohammadi&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=MID-Stack%20Developer%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Robotics%20World%20Champion&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=800&color=06B6D4&center=true&vCenter=true&width=750&lines=%F0%9F%A4%96+Two-time+FIRA+RoboWorld+Cup+Champion;%F0%9F%A7%A0+Building+AI+that+thinks%2C+robots+that+move;%E2%9A%A1+Python+%E2%80%A2+C%2B%2B+%E2%80%A2+C%23+%E2%80%A2+JavaScript+%E2%80%A2+Arduino;%F0%9F%8E%93+Harvard+CS50x+%7C+CS50+AI+%7C+CS50+Python;%F0%9F%8F%81+Next+stop%3A+Rescue+Maze+U19" alt="Typing SVG" />
 
