@@ -225,17 +225,55 @@ flowchart LR
 *Enter a maze no one has mapped. Chart it. Find the souls within. Return.*<br>
 *No pilot. No map. No second attempt.*
 
+</div>
+
+```mermaid
+flowchart LR
+    A(["⌂ &nbsp;THE THRESHOLD&nbsp;"]) --> B["◈ &nbsp;CHART&nbsp;<br/>the unknown"]
+    B --> C["✦ &nbsp;FIND&nbsp;<br/>the fallen"]
+    C --> D["↺ &nbsp;RETURN&nbsp;<br/>by the thread"]
+    D --> E(["★ &nbsp;VICTORY&nbsp;"])
+
+    style A fill:#17150F,stroke:#D4AF37,stroke-width:3px,color:#D4AF37
+    style B fill:#4A1D4E,stroke:#D4AF37,stroke-width:3px,color:#F0E6D2
+    style C fill:#8B1A1A,stroke:#D4AF37,stroke-width:3px,color:#F0E6D2
+    style D fill:#4A1D4E,stroke:#D4AF37,stroke-width:3px,color:#F0E6D2
+    style E fill:#D4AF37,stroke:#17150F,stroke-width:3px,color:#17150F
 ```
-        █████████████████████       >  the entering
-        █>··█···········█···█       ·  the thread
-        ███·█·█████████·█·█·█       ¶  a soul found
-        █···█·········█·█·█·█       █  the wall
-        █·███████████·█·█·█·█
-        █·············█···█·█          RUN I ····· charted
-        █·█████████████████·█          RUN II ···· quickened
-        █·················¶·█          RUN III ··· yet to come
-        █████████████████████
-```
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### ◈
+
+**I · CHART**
+
+<sub>Map a world with no prior knowledge of it, and hold the map true as dead-reckoning drifts across a long run.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### ✦
+
+**II · FIND**
+
+<sub>Detect the fallen under conditions that refuse to repeat — shifting light, uneven ground, silence where a signal should be.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### ↺
+
+**III · RETURN**
+
+<sub>Retrace the thread of Ariadne. Recover from stalls, slips and ramps, and be out before the hour runs down.</sub>
+
+</td>
+</tr>
+</table>
 
 <sub>**Carried into the maze:** sensor fusion from two campaigns of Air · PID tuning from flight · search and uncertainty from CS50 AI · memory-frugal C from CS50x · the testing discipline of CS50P</sub>
 
